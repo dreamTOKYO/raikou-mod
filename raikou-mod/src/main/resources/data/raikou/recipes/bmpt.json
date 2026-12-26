@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "pattern": [" X ", "III", "RRR"], "key": {"X": {"item": "minecraft:dispenser"}, "I": {"item": "minecraft:iron_block"}, "R": {"item": "minecraft:redstone_block"}}, "result": {"item": "raikou:bmpt"}}
